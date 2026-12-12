@@ -36,7 +36,7 @@ local bookmarks = "~/scripts/rofi-bookmarks"
 local mainMod = "SUPER"
 
 hl.bind(mainMod .. " + L", layout.cycle)
-hl.bind(mainMod .. " + SHIFT + F23", layout.cycle)
+hl.bind(mainMod .. " + SHIFT + code:201", layout.cycle)
 hl.bind(mainMod .. " + SHIFT + L", layout.reset)
 hl.bind(mainMod .. " + Q", hl.dsp.window.close())
 hl.bind(mainMod .. " + BackSpace", hl.dsp.exec_cmd(power_menu))
